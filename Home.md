@@ -160,7 +160,10 @@ tags:
 paths:
   /pets:
     post:
-      ...
+      summary: Returns a list of pets.
+      responses:
+        "200":
+          description: Ok
 ```
 
 After:
@@ -172,6 +175,10 @@ tags:
 paths:
   /pets:
     post:
-    tags:
-      - tag1
+      tags:
+        - tag1
+      summary: Returns a list of pets.
+      responses:
+        "200":
+          description: Ok
 ```
