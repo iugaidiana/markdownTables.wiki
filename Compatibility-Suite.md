@@ -1,11 +1,8 @@
+# OpenAPI
 
-# Compatibility Suite
+## Genereal Operation Parameters
 
-## OpenAPI
-
-### Genereal Operation Parameters
-
-#### 1. add new endpoint <a name="add-new-path"></a>
+### 1. add new endpoint <a name="add-new-path"></a>
 Add enpoint with one method
 
 | path to the change          | change id              | link             | severity      | 
@@ -40,7 +37,7 @@ paths:
 
 ***
 
-#### 2. remove endpoint
+### 2. remove endpoint
 Remove endpoint with one method
 
 | path to the change          | change id              | link             | severity      | 
@@ -75,7 +72,7 @@ paths:
 
 ***
 
-#### 3. add new method <a name="add-new-method"></a>
+### 3. add new method <a name="add-new-method"></a>
 
 | path to the change          | change id              | link             | severity      | 
 | :-------------------------- | :--------------------- | :--------------- | :--------     | 
@@ -108,7 +105,7 @@ paths:
 
 ***
 
-#### 4. remove method
+### 4. remove method
 Remove non-deprecated method 
 
 | path to the change          | change id              | link             | severity      | 
@@ -142,7 +139,7 @@ paths:
 
 ***
 
-#### 5. add tag
+### 5. add tag
 Add tag to the operation
 
 | path to the change                 | change id              | link             | severity      | 
