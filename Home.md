@@ -4,9 +4,6 @@
 ## OpenAPI
 
 ### Genereal Operation Parameters
-1. add new endpoint (#add-new-path)
-2. remove endpoint (#remove-path)
-3. add new method  (#add-new-method)
 
 #### 1. add new endpoint <a name="add-new-path"></a>
 Add enpoint with one method
