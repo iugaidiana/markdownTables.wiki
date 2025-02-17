@@ -147,7 +147,7 @@ Add tag to the operation
 
 | path to the change               | change id              | link             | severity      | 
 | :--------------------------      | :--------------------- | :--------------- | :--------     | 
-| paths.[*].[*].tags.**\<value>\** | add-tag                |                  | annotation    |
+| paths.[\*].[\*].tags.**\<value>\** | add-tag                |                  | annotation    |
 
 
 **Example:**
